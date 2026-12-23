@@ -105,6 +105,28 @@
   }
   @media (max-width: 639px) { #contrato .panel { --p-h: 220px; } }
 </style>
+<style>
+  /* ritmo do site: cada seção tem a altura do próprio conteúdo (o kit forçava uma tela inteira e sobravam vazios)
+     e, no computador, tamanhos cerca de 10 a 20% menores */
+  main > section.section, footer.closing { height: auto; min-height: 0; padding-block: 56px; scroll-margin-top: 24px; }
+  main > section.section > .wrap, footer.closing > .wrap { height: auto; }
+  main > section.section + section.section:not(.ground-inverse):not(#obras) { padding-top: 16px; }
+  @media (max-width: 639px) {
+    main > section.section:not(.hero, .section--hero), footer.closing { min-height: 0; }
+  }
+  @media (min-width: 1024px) {
+    :root {
+      --container: 1160px; --head-gap: 32px; --hgap: 40px; --hpadb: 48px;
+      --t-h1: clamp(38px, 1.1vw + 34px, 56px); --t-h2: clamp(30px, .5vw + 28px, 38px);
+      --t-lead: 18px; --t-card: 18px; --t-h3: 24px;
+    }
+    main > section.section, footer.closing { padding-block: 72px; }
+    main > .hero { height: min(100svh, 720px); }
+    #contrato .panel { --p-h: 290px; }
+    #obras .pair__img { height: 360px; }
+    #obras .develop { align-self: start; height: 590px; }
+  }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
