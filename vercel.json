@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/whatsapp",
+      "destination": "https://wa.me/5571992949859?text=Ol%C3%A1%21%20Vim%20pelo%20perfil%20do%20Instagram%20e%20quero%20mandar%20uma%20foto%20do%20problema.",
+      "permanent": false
+    },
+    {
+      "source": "/story",
+      "destination": "https://wa.me/5571992949859?text=Ol%C3%A1%21%20Vi%20o%20story%20da%20GridTech%20e%20quero%20mandar%20uma%20foto%20do%20problema.",
+      "permanent": false
+    },
+    {
+      "source": "/google",
+      "destination": "https://wa.me/5571992949859?text=Ol%C3%A1%21%20Encontrei%20a%20GridTech%20no%20Google%20e%20quero%20mandar%20uma%20foto%20do%20problema.",
+      "permanent": false
+    },
+    {
+      "source": "/indicacao",
+      "destination": "https://wa.me/5571992949859?text=Ol%C3%A1%21%20Recebi%20a%20indica%C3%A7%C3%A3o%20da%20GridTech%20e%20quero%20mandar%20uma%20foto%20do%20problema.",
+      "permanent": false
+    }
+  ]
+}
