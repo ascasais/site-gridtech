@@ -124,8 +124,32 @@
     main > .hero { height: min(100svh, 720px); }
     #contrato .panel { --p-h: 290px; }
     #obras .pair__img { height: 360px; }
-    #obras .develop { align-self: start; height: 590px; }
+    /* as duas colunas de cada seção terminam na mesma linha */
+    #obras .develop { align-self: stretch; height: 0; min-height: 100%; }
+    .hero--split .hero__text { align-self: stretch; display: flex; flex-direction: column; }
+    .hero--split .hero__text > .hero-facts { margin-top: auto; }
+    .hero-facts { grid-template-columns: repeat(3, auto); justify-content: space-between; white-space: nowrap; }
+    .hero-facts dd { text-box: trim-end cap alphabetic; }
+    #portal .grid { align-items: stretch; }
+    #portal .frame { aspect-ratio: auto; height: 500px; }
+    #portal .stack-6 { display: flex; flex-direction: column; }
+    #portal .facts-list { flex: 1; grid-auto-rows: 1fr; gap: 0; }
+    #portal .facts-list li { display: flex; align-items: center; padding: 0; }
+    #portal .stack-6 > p:last-child { margin-bottom: 0; line-height: 1; }
+    /* o checklist aparece inteiro e no centro do quadro */
+    #portal .stage { -webkit-mask: none; mask: none; }
+    #portal .stage::after { display: none; }
+    #portal .stage > .to-edge { inset: 0; width: auto; max-width: none; display: grid; place-content: center; }
+    #portal .stage > .to-edge > .ui { width: 400px; height: auto; }
   }
+  @media (min-width: 1024px) and (max-width: 1179px) {
+    .hero--split h1 { font-size: 40px; }
+    .nav__link { font-size: 13px; }
+    .hero-facts dt { font-size: 12px; }
+    .hero-facts dd { font-size: 14px; }
+    #portal .stage > .to-edge > .ui { width: 340px; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) { #portal .stage > .to-edge { left: calc(50% - 170px); } }
 </style>
 <script type="application/ld+json">
 {
